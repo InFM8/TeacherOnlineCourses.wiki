@@ -1,5 +1,7 @@
 1. Clone this repository
 2. Open project -> application.properties -> change your data:
+![image](https://user-images.githubusercontent.com/74858032/178805936-2624afc2-e06e-4ddd-8d87-2a7ddf96f52a.png)
+
 * a. spring.datasource.url=jdbc:mysql://localhost:3306/yourDatabaseName
 * b. Turn on your database server (I using XAMPP)
 * c. Open your browser, go to localhost/phpmyadmin -> SQL
