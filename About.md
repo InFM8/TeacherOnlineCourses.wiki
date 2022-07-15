@@ -1,5 +1,5 @@
 ### Online Teacher Courses
-This is web application about to Online courses which
+This is web application for online courses which
 include at the moment 8 tables with various mapping:
 
 * Category
