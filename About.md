@@ -1,4 +1,4 @@
-### Online Teacher Courses
+
 This is web application for online courses which
 include at the moment 8 tables with various mapping:
 
@@ -24,7 +24,7 @@ Users roles:
 * Admin
 
 ### Student dashboard
-* allows update own profile
+* Allows update own profile
 * Purchase a course
 * Leave a comment
 
@@ -43,6 +43,9 @@ Users roles:
 
 
 ### Teacher dashboard
+* Allows update own profile
+
+![image](https://user-images.githubusercontent.com/74858032/179502105-19721983-b335-4668-be05-ea6cddda3249.png)
 
 
 
