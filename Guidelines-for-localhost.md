@@ -1,4 +1,4 @@
-1. Clone this repository `git clone https://github.com/InFM8/TeacherOnlineCourses.git`
+1. Clone this repository `$ git clone https://github.com/InFM8/TeacherOnlineCourses.git`
 2. Open project -> resources/application.properties -> change your data:
 
 *  a. `spring.datasource.url=jdbc:mysql://localhost:3306/yourDatabaseName`
