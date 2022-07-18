@@ -46,9 +46,11 @@ Users roles:
 * Allows update own profile
 * Create, read category
 * CRUD Course, Lesson topics, Lessons
-* Report reviews
+* Report reviews to admin
 
 ![image](https://user-images.githubusercontent.com/74858032/179502105-19721983-b335-4668-be05-ea6cddda3249.png)
+![image](https://user-images.githubusercontent.com/74858032/179519620-0cdb4e83-78ea-4e24-a6f3-701a560a258e.png)
+
 
 
 
