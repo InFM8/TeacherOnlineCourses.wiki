@@ -59,6 +59,7 @@ Users roles:
 * Delete/Restore reported comments
 
 ![image](https://user-images.githubusercontent.com/74858032/179521388-f01da17f-e37c-4350-8eea-64b69886f353.png)
+![image](https://user-images.githubusercontent.com/74858032/179521785-c899bcc0-59da-41ad-8b8e-65948afa9bac.png)
 
 
 
