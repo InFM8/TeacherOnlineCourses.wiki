@@ -31,7 +31,7 @@ Users roles:
 ![image](https://user-images.githubusercontent.com/74858032/179497684-fe1ce19b-d797-4007-b2cb-9fbc01ea9c3b.png) 
 
 
-![image](https://user-images.githubusercontent.com/74858032/179498129-01697499-d288-4f86-b9b7-13e8fd05eb43.png)
+![image](https://user-images.githubusercontent.com/74858032/179500608-9ce7bba7-a7e8-47bc-924b-ce4c4d42f01f.png)
 ![image](https://user-images.githubusercontent.com/74858032/179499970-a8de7575-c4ca-471b-bd93-229cc1f10627.png)
 
 ![image](https://user-images.githubusercontent.com/74858032/179500192-b0fc65b2-1108-4ae3-b8a9-18c9f8a4770d.png)
