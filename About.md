@@ -26,7 +26,7 @@ Users roles:
 Student dashboard
 * allows update own profile
 * Purchase a course
-* And leave a comment
+* Leave a comment
 
 ![image](https://user-images.githubusercontent.com/74858032/179497684-fe1ce19b-d797-4007-b2cb-9fbc01ea9c3b.png) 
 
