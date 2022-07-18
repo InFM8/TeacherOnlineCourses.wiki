@@ -27,6 +27,7 @@ Users roles:
 * Allows update own profile
 * Purchase a course
 * Leave a comment
+
 ![image](https://user-images.githubusercontent.com/74858032/179519852-a7a819ae-6ada-4033-8ce8-98f1a8f1cd38.png)
 
 
