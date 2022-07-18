@@ -1,3 +1,4 @@
+## Short project guide 
 
 This is web application for online courses which
 include at the moment 8 tables with various mapping:
