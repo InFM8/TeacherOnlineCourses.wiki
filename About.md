@@ -57,7 +57,7 @@ Users roles:
 * CRUD Category, Course, Lesson topics, Lessons
 * Read all teacher Courses, Lesson topics, Lessons
 
-![image](https://user-images.githubusercontent.com/74858032/179521224-02348593-555a-4d1e-ba7d-fd47a3162252.png)
+![image](https://user-images.githubusercontent.com/74858032/179521388-f01da17f-e37c-4350-8eea-64b69886f353.png)
 
 
 
