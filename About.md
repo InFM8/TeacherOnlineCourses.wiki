@@ -24,12 +24,14 @@ Users roles:
 * Admin
 
 Student dashboard
-
-![image](https://user-images.githubusercontent.com/74858032/179497684-fe1ce19b-d797-4007-b2cb-9fbc01ea9c3b.png) 
-* allows only update own profile,
-![image](https://user-images.githubusercontent.com/74858032/179498129-01697499-d288-4f86-b9b7-13e8fd05eb43.png)
+* allows update own profile
 * Purchase a course
-![image](https://user-images.githubusercontent.com/74858032/179498309-ac39b15f-5ec1-4bb0-8e1c-78faf172effd.png)
 * And leave a comment
+![image](https://user-images.githubusercontent.com/74858032/179497684-fe1ce19b-d797-4007-b2cb-9fbc01ea9c3b.png) 
+
+![image](https://user-images.githubusercontent.com/74858032/179498129-01697499-d288-4f86-b9b7-13e8fd05eb43.png)
+
+![image](https://user-images.githubusercontent.com/74858032/179498309-ac39b15f-5ec1-4bb0-8e1c-78faf172effd.png)
+
 
 
