@@ -56,6 +56,7 @@ Users roles:
 * Allows update own profile
 * CRUD Category, Course, Lesson topics, Lessons
 * Read all teacher Courses, Lesson topics, Lessons
+* Delete/Restore reported comments
 
 ![image](https://user-images.githubusercontent.com/74858032/179521388-f01da17f-e37c-4350-8eea-64b69886f353.png)
 
