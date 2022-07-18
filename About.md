@@ -52,6 +52,13 @@ Users roles:
 ![image](https://user-images.githubusercontent.com/74858032/179520275-2f8b49a0-cef2-4b87-8125-67c0ecdd932a.png)
 
 
+### Admin dashboard
+* Allows update own profile
+* CRUD Category, Course, Lesson topics, Lessons
+* Read all teacher Courses, Lesson topics, Lessons
+
+![image](https://user-images.githubusercontent.com/74858032/179521224-02348593-555a-4d1e-ba7d-fd47a3162252.png)
+
 
 
 
