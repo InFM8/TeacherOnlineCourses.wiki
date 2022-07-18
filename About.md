@@ -46,6 +46,7 @@ Users roles:
 * Allows update own profile
 * Create, read category
 * CRUD Course, Lesson topics, Lessons
+* Report reviews
 
 ![image](https://user-images.githubusercontent.com/74858032/179502105-19721983-b335-4668-be05-ea6cddda3249.png)
 
