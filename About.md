@@ -27,6 +27,7 @@ Student dashboard
 * allows update own profile
 * Purchase a course
 * And leave a comment
+
 ![image](https://user-images.githubusercontent.com/74858032/179497684-fe1ce19b-d797-4007-b2cb-9fbc01ea9c3b.png) 
 
 ![image](https://user-images.githubusercontent.com/74858032/179498129-01697499-d288-4f86-b9b7-13e8fd05eb43.png)
