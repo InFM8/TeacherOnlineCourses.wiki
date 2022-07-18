@@ -23,7 +23,7 @@ Users roles:
 * Teacher
 * Admin
 
-Student dashboard
+### Student dashboard
 * allows update own profile
 * Purchase a course
 * Leave a comment
