@@ -1,10 +1,10 @@
 1. Clone this repository `git clone https://github.com/InFM8/TeacherOnlineCourses.git`
 2. Open project -> resources/application.properties -> change your data:
 
-*  a. spring.datasource.url=jdbc:mysql://localhost:3306/yourDatabaseName
+*  a. `spring.datasource.url=jdbc:mysql://localhost:3306/yourDatabaseName`
 *  b. Turn on your database server (I using [XAMPP](https://www.apachefriends.org/index.html) package)
 *  c. Open your browser, go to localhost/phpmyadmin -> SQL
-*  d. 'CREATE DATABASE yourDatabaseName'
+*  d. `CREATE DATABASE yourDatabaseName`
 *  e. Back to the project -> resources/application.properties, uncomment 'automatically creating' rows and start the project.
 ![image](https://user-images.githubusercontent.com/74858032/178805662-007ad37f-5264-4bb6-94a8-1dc819a4fb87.png)
 
