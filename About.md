@@ -49,7 +49,7 @@ Users roles:
 * Report reviews to admin
 
 ![image](https://user-images.githubusercontent.com/74858032/179502105-19721983-b335-4668-be05-ea6cddda3249.png)
-![image](https://user-images.githubusercontent.com/74858032/179519620-0cdb4e83-78ea-4e24-a6f3-701a560a258e.png)
+![image](https://user-images.githubusercontent.com/74858032/179520275-2f8b49a0-cef2-4b87-8125-67c0ecdd932a.png)
 
 
 
